@@ -20,6 +20,11 @@ its notes say which file to pick for your system.
 
 ## Installing
 
+- **Windows** - `ScreenShot-<version>-windows-setup.exe` installs into
+  `%LOCALAPPDATA%\Programs\ScreenShot` without administrator rights, picks the
+  x64 or ARM64 build itself, adds a Start menu entry and a sign-in entry, and
+  is removed under Settings > Apps. The `.zip` files hold the bare
+  `ScreenShot.exe` for use without installing.
 - **macOS** - open the DMG and drag ScreenShot to Applications. To start it
   at login, add it under System Settings > General > Login Items.
 - **Linux** - the `.deb`, `.rpm` and Arch packages install system-wide and
@@ -34,7 +39,8 @@ its notes say which file to pick for your system.
 
 `SHA256SUMS` in each release lists the checksum of every file.
 
-The builds are not code-signed yet. On macOS, open ScreenShot once, then
+The builds are not code-signed yet. Windows SmartScreen may warn before the
+installer runs (More info > Run anyway). On macOS, open ScreenShot once, then
 allow it under System Settings > Privacy & Security > Open Anyway; Screen
 Recording permission has to be granted again after each update.
 
