@@ -1,0 +1,12 @@
+Copyright (c) 2026 Teknolig. All rights reserved.
+
+ScreenShot is proprietary software. No license to its source code is granted.
+
+Third-party components shipped with ScreenShot keep their own licenses:
+
+- The ScreenShot GNOME Shell extension (screenshot@teknolig.com), included in
+  the Linux packages, is licensed under the GNU General Public License,
+  version 2 or later. Its complete source and the license text (COPYING) are
+  installed with it under gnome-shell/extensions/screenshot@teknolig.com.
+- The toolbar font, Noto Sans, is licensed under the SIL Open Font License,
+  version 1.1. Its license text (OFL.txt) ships in every package and archive.
