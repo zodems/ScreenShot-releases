@@ -39,10 +39,10 @@ its notes say which file to pick for your system.
 
 `SHA256SUMS` in each release lists the checksum of every file.
 
-The builds are not code-signed yet. Windows SmartScreen may warn before the
-installer runs (More info > Run anyway). On macOS, open ScreenShot once, then
-allow it under System Settings > Privacy & Security > Open Anyway; Screen
-Recording permission has to be granted again after each update.
+The macOS app and disk image are signed with a Developer ID and notarized by
+Apple, so macOS opens them without a warning. The Windows builds are not
+code-signed yet; Windows SmartScreen may warn before the installer runs (More
+info > Run anyway).
 
 ## License
 
