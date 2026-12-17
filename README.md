@@ -37,7 +37,17 @@ its notes say which file to pick for your system.
   in Quick Settings. Installed while you are logged in, it shows up after the
   next login.
 
-`SHA256SUMS` in each release lists the checksum of every file.
+`SHA256SUMS` in each release lists the checksum of every file, and
+`SHA256SUMS.asc` signs it with the ScreenShot release key
+([screenshot-release-signing.asc](screenshot-release-signing.asc), fingerprint
+`D7E5 BB6D 6DF4 1073 8E0E  E84C CDEA D51F 54E9 0A86`). To check a download on
+Linux, with the files in one folder:
+
+```
+gpg --import screenshot-release-signing.asc
+gpg --verify SHA256SUMS.asc SHA256SUMS
+sha256sum --check --ignore-missing SHA256SUMS
+```
 
 The macOS app and disk image are signed with a Developer ID and notarized by
 Apple, so macOS opens them without a warning. The Windows builds are not
